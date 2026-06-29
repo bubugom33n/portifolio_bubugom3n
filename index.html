@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bubu Gom3n | Portfolio & Commissions</title>
+  <meta name="description" content="Portfólio de Artes BubuGom3n." />
+  <meta name="theme-color" content="#0b1020" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="BubuGom3n | Portfolio & Commissions" />
+  <meta property="og:description" content="Portfolio para exibição de artes para commissions." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=1200&q=80" />
+
+  <!-- Favicon placeholder -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230b1020'/%3E%3Cpath d='M18 44L30 16h6l12 28h-7l-2.6-6h-14L22 44h-4zm13.6-11h9.1L36.2 22l-4.6 11z' fill='%23ffffff'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__ring"></div>
+  </div>
+
+  <!-- Header -->
+  <header class="header" id="top">
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="Ir para o topo">
+        <span class="brand__logo"></span>
+        <span class="brand__name">BubuGom3n</span>
+      </a>
+
+      <button class="nav__toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="navMenu">☰</button>
+
+      <nav class="nav__menu" id="navMenu" aria-label="Menu principal">
+        <a href="#home">Home</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#portfolio">Portfólio</a>
+        <a href="#processo">Processo</a>
+        <a href="#commissions">Commissions</a
+>        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero section" id="home">
+      <div class="container hero__grid reveal">
+        <div class="hero__content">
+          <p class="eyebrow">Digital Artist • Character Designer • Commissions Open</p>
+          <h1>Site para demonstração das minhas artes.</h1>
+          <p class="hero__text">Portfólio para apresentar personagens, fanarts, ilustrações e trabalhos com commissions e muito mais.</p>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#portfolio">Ver Portfólio</a>
+            <a class="btn btn--ghost" href="#commissions">Commissions</a>
+          </div>
+        </div>
+
+        <div class="hero__art card">
+          <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=1200&q=80" alt="Ilustração em destaque do artista" loading="eager">
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre -->
+    <section class="section" id="sobre">
+      <div class="container about reveal">
+        <div class="about__image card">
+          <img src="https://images.unsplash.com/photo-1545239351-1141bd82e8a6?auto=format&fit=crop&w=900&q=80" alt="Avatar ou foto do artista" loading="lazy">
+        </div>
+
+        <div class="about__content">
+          <h2>Sobre Mim</h2>
+          <p>Olá! Sou um artista digital brasileiro apaixonado por criar personagens e contar histórias através da ilustração. Meu foco são personagens originais, fanarts e ilustrações expressivas.</p>
+
+          <div class="tags" aria-label="Idiomas e especialidades">
+            <span>Português</span>
+            <span>English</span>
+            <span>Character Design</span>
+            <span>Illustration</span>
+            <span>OC</span>
+            <span>Fanart</span>
+            <span>Reference Sheets</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfólio -->
+    <section class="section section--large" id="portfolio">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2>Portfólio</h2>
+          <p>Filtre os trabalhos por categoria e clique para ver os detalhes.</p>
+        </div>
+
+        <div class="filters reveal" role="toolbar" aria-label="Filtros do portfólio">
+          <button class="filter active" data-filter="all">Todos</button>
+          <button class="filter" data-filter="Character Design">Character Design</button>
+          <button class="filter" data-filter="Portraits">Portraits</button>
+          <button class="filter" data-filter="Full Body">Full Body</button>
+          <button class="filter" data-filter="Reference Sheets">Reference Sheets</button>
+          <button class="filter" data-filter="Fanarts">Fanarts</button>
+          <button class="filter" data-filter="Traditional Art">Traditional Art</button>
+        </div>
+
+        <div class="grid gallery reveal" id="gallery"></div>
+      </div>
+    </section>
+
+    <!-- Processo -->
+    <section class="section" id="processo">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2>Processo de Trabalho</h2>
+          <p>Um fluxo simples e visual do desenvolvimento de cada peça.</p>
+        </div>
+
+        <div class="process reveal">
+          <div class="process__step card">
+            <img src="nome da img na pasta rascunho" alt="Sketch" loading="lazy">
+            <h3>Sketch</h3>
+          </div>
+
+          <div class="process__arrow">→</div>
+
+          <div class="process__step card">
+            <img src="nome da img na pasta lineart" alt="Lineart" loading="lazy">
+            <h3>Lineart</h3>
+          </div>
+
+          <div class="process__arrow">→</div>
+
+          <div class="process__step card">
+            <img src="nome da img na pasta color" alt="Flat Colors" loading="lazy">
+            <h3>Flat Colors</h3>
+          </div>
+
+          <div class="process__arrow"></div>
+
+          <div class="process__step card">
+            <img src="nome da img na pasta render process" alt="Rendering" loading="lazy">
+            <h3>Rendering</h3>
+          </div>
+
+          <div class="process__arrow">→</div>
+
+          <div class="process__step card">
+            <img src="nome da img na pasta resultado final" alt="Resultado Final" loading="lazy">
+            <h3>Resultado Final</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Commissions -->
+    <section class="section" id="commissions">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2>Commissions</h2>
+          <p>Preços de cada serviço.</p>
+        </div>
+
+        <div class="cards commissions reveal">
+          <article class="service card">
+            <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=900&q=80" alt="Bust" loading="lazy">
+            <div>
+              <h3>Bust</h3>
+              <p>Ilustração do busto com foco em expressão e detalhes.</p>
+              <strong>R$ 10 à 20</strong>
+            </div>
+          </article>
+
+          <article class="service card">
+            <img src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=900&q=80" alt="Half Body" loading="lazy">
+            <div>
+              <h3>Half Body</h3>
+              <p>Arte até a cintura com pose e composição equilibradas.</p>
+              <strong>R$ 15 à 25</strong>
+            </div>
+          </article>
+
+          <article class="service card">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80" alt="Full Body" loading="lazy">
+            <div>
+              <h3>Full Body</h3>
+              <p>Personagem completo com pose dinâmica e acabamento premium.</p>
+              <strong>R$ 20 à 30</strong>
+            </div>
+          </article>
+
+          <article class="service card">
+            <img src="https://images.unsplash.com/photo-1513245543132-31f507417b26?auto=format&fit=crop&w=900&q=80" alt="Reference Sheet" loading="lazy">
+            <div>
+              <h3>Reference Sheet</h3>
+              <p>Ficha visual organizada para personagens originais.</p>
+              <strong>R$ 30 à 40</strong>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+   
+    <!-- Galeria destaque -->
+    <section class="section" aria-label="Galeria destaque">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2>Galeria Destaque</h2>
+        </div>
+
+        <div class="carousel reveal" id="carousel">
+          <button class="carousel__btn carousel__btn--prev" aria-label="Anterior">‹</button>
+
+          <div class="carousel__viewport">
+            <div class="carousel__track">
+              <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=1200&q=80" alt="Trabalho em destaque 1" loading="lazy">
+              <img src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=1200&q=80" alt="Trabalho em destaque 2" loading="lazy">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=1200&q=80" alt="Trabalho em destaque 3" loading="lazy">
+            </div>
+          </div>
+
+          <button class="carousel__btn carousel__btn--next" aria-label="Próximo">›</button>
+          <div class="carousel__dots" aria-label="Indicadores do carrossel"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Estatísticas -->
+    <section class="section">
+      <div class="container stats reveal">
+        <div class="stat card">
+          <span>✦</span>
+          <strong>0</strong>
+          <p>Projetos realizados</p>
+        </div>
+
+        <div class="stat card">
+          <span>☺</span>
+          <strong>0</strong>
+          <p>Clientes</p>
+        </div>
+
+        <div class="stat card">
+          <span>⟡</span>
+          <strong>7</strong>
+          <p>Anos desenhando</p>
+        </div>
+
+        <div class="stat card">
+          <span>★</span>
+          <strong>4.9/5</strong>
+          <p>Avaliação</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section class="section" id="contato">
+      <div class="container contact reveal">
+        <div>
+          <div class="section__head">
+            <h2>Contato</h2>
+            <p>Redes e formulário para novas commissions.</p>
+          </div>
+
+          <div class="socials" aria-label="Redes sociais">
+            <a href="#">Instagram</a>
+            <a href="#">Twitter/X</a>
+            <a href="#">Bluesky</a>
+            <a href="#">Discord</a>
+            <a href="#">Email</a>
+            <a href="#">ArtStation</a>
+            <a href="#">Cara</a>
+          </div>
+        </div>
+
+        <form class="form card">
+          <label>
+            Nome
+            <input type="text" placeholder="Seu nome" required>
+          </label>
+
+          <label>
+            Email
+            <input type="email" placeholder="seu@email.com" required>
+          </label>
+
+          <label>
+            Mensagem
+            <textarea rows="5" placeholder="Conte sobre sua ideia" required></textarea>
+          </label>
+
+          <button class="btn btn--primary" type="submit">Enviar</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <h3>BubuGom3n</h3>
+        <p>© 2026 Todos os direitos reservados.</p>
+      </div>
+
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Voltar ao topo">↑</button>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <div class="lightbox__content card" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+      <button class="lightbox__close" aria-label="Fechar">×</button>
+      <img id="lightboxImg" alt="">
+      <div class="lightbox__meta">
+        <h3 id="lightboxTitle"></h3>
+        <p id="lightboxDesc"></p>
+        <span id="lightboxCat"></span>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
